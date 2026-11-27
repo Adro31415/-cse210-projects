@@ -25,7 +25,7 @@ class Program
         Fraction fraction5 = new Fraction(5);
         Fraction fraction6 = new Fraction(3 , 4);
         Fraction fraction7 = new Fraction(1 , 3);
-
+        
         Console.WriteLine($"{fraction4.GetFractionString()} , {fraction4.GetDecimalValue()}");
         Console.WriteLine($"{fraction5.GetFractionString()} , {fraction5.GetDecimalValue()}");
         Console.WriteLine($"{fraction6.GetFractionString()} , {fraction6.GetDecimalValue()}");
