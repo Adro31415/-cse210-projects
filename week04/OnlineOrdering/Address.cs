@@ -19,7 +19,7 @@ public class Address
     //Methods
     public bool IsUSA()
     {
-        if (_country == "USA")
+        if (_country == "USAk")
         {
             return true;
         }
